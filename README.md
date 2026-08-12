@@ -53,4 +53,4 @@ Professional Rally Navigator - Old Friends Rally Team
 ## Let's Connect
 
 - LinkedIn: www.linkedin.com/in/bernardo-oliveira1
-- Resume: [Download PDF](https://github.com/BernardoOliveira2/BernardoOliveira2/blob/main/Resume_Bernardo_Oliveira.pdf)
+- Resume: [Download PDF](https://github.com/BernardoOliveira2/BernardoOliveira2/blob/main/Resume%20Bernardo%20Oliveira.pdf)
